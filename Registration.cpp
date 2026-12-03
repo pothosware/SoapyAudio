@@ -24,7 +24,7 @@
 
 #include "SoapyAudio.hpp"
 #include <SoapySDR/Registry.hpp>
-#include <cstdlib> //malloc
+#include <cstdlib> // malloc
 
 static std::vector<SoapySDR::Kwargs> findAudio(const SoapySDR::Kwargs &args) {
   std::vector<SoapySDR::Kwargs> results;

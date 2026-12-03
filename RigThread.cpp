@@ -10,16 +10,16 @@ void *RigThread::threadMain() {
   terminated.store(false);
   run();
   return this;
-};
+}
 
 void *RigThread::pthread_helper(void *context) {
   return ((RigThread *)context)->threadMain();
-};
+}
 #else
 void RigThread::threadMain() {
   terminated.store(false);
   run();
-};
+}
 #endif
 
 void RigThread::setup(rig_model_t rig_model, std::string rig_file,
@@ -27,7 +27,7 @@ void RigThread::setup(rig_model_t rig_model, std::string rig_file,
   rigModel = rig_model;
   rigFile = rig_file;
   serialRate = serial_rate;
-};
+}
 
 void RigThread::run() {
   int retcode;
@@ -89,7 +89,7 @@ void RigThread::run() {
   rig_cleanup(rig);
 
   SoapySDR_log(SOAPY_SDR_DEBUG, "Rig thread exiting.");
-};
+}
 
 freq_t RigThread::getFrequency() {
   if (freqChanged.load()) {
@@ -104,7 +104,7 @@ void RigThread::setFrequency(freq_t new_freq) {
   freqChanged.store(true);
 }
 
-void RigThread::terminate() { terminated.store(true); };
+void RigThread::terminate() { terminated.store(true); }
 
 bool RigThread::isTerminated() { return terminated.load(); }
 #endif

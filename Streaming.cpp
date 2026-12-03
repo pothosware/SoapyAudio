@@ -24,8 +24,8 @@
 
 #include "SoapyAudio.hpp"
 #include <SoapySDR/Logger.hpp>
-#include <algorithm> //min
-#include <climits>   //SHRT_MAX
+#include <algorithm> // min
+#include <climits>   // SHRT_MAX
 #include <cstring>   // memcpy
 
 std::vector<std::string>

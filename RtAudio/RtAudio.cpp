@@ -2752,7 +2752,7 @@ std::string escapeJackPortRegex(std::string &str) {
 }
 
 #if !defined(__RTAUDIO_DEBUG__)
-static void jackSilentError(const char *) {};
+static void jackSilentError(const char *) {}
 #endif
 
 RtApiJack ::RtApiJack() : shouldAutoconnect_(true) {
@@ -5959,7 +5959,7 @@ bool RtApiWasapi::probeDeviceOpen(unsigned int deviceId, StreamMode mode,
     stream_.callbackInfo.priority = 0;
 
   ///! TODO: RTAUDIO_MINIMIZE_LATENCY // Provide stream buffers directly to
-  ///callback ! TODO: RTAUDIO_HOG_DEVICE       // Exclusive mode
+  // /callback ! TODO: RTAUDIO_HOG_DEVICE       // Exclusive mode
 
   methodResult = SUCCESS;
 
