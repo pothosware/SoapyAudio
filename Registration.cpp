@@ -38,7 +38,7 @@ static std::vector<SoapySDR::Kwargs> findAudio(const SoapySDR::Kwargs &args)
         RtAudio::DeviceInfo info = endac.getDeviceInfo(ids[i]);
         SoapySDR::Kwargs soapyInfo;
 
-        soapyInfo["device_id"] = std::to_string(i);
+        soapyInfo["device_id"] = std::to_string(ids[i]);
         soapyInfo["label"] = info.name;
         soapyInfo["default_output"] = info.isDefaultOutput ? "True" : "False";
         soapyInfo["default_input"] = info.isDefaultInput ? "True" : "False";
