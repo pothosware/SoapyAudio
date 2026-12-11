@@ -1,3 +1,9 @@
+Release 0.2.1 (2026-12-11)
+==========================
+
+- Fix the device_id (#28)
+- Update RtAudio README and LICENSE (#26)
+
 Release 0.2.0 (2026-11-14)
 ==========================
 

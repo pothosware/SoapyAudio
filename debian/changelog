@@ -1,3 +1,9 @@
+soapyaudio (0.2.1-1) unstable; urgency=low
+
+  * Release 0.2.1 (2026-12-11)
+
+ -- Christian W. Zuckschwerdt <zany@triq.net>  Fri, 11 Dec 2026 21:00:00 -0000
+
 soapyaudio (0.2.0-1) unstable; urgency=low
 
   * Release 0.2.0 (2026-11-14)
